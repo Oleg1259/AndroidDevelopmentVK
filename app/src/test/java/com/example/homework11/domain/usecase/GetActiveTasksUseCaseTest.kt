@@ -12,6 +12,7 @@ import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Test
 
+
 class GetActiveTasksUseCaseTest {
 
     private val repository: TaskRepository = mockk()
