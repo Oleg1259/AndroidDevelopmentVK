@@ -20,6 +20,7 @@ import com.example.homework12.presentation.appdetails.AppDetailsScreen
 import com.example.homework12.presentation.appdetails.AppDetailsViewModel
 import kotlinx.coroutines.launch
 
+
 class MainActivity : ComponentActivity() {
 
     // В реальном проекте эти зависимости выносятся в Hilt / Koin / AppContainer
