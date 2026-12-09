@@ -1,4 +1,4 @@
-package com.example.vkeducation // Замените на имя вашего пакета, если отличается
+package com.example.homework5 // Замените на имя вашего пакета, если отличается
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -107,7 +107,7 @@ fun AppRowItem(
                 .background(Color(0xFF0077FF).copy(alpha = 0.1f))
         )
         Spacer(modifier = Modifier.width(12.dp))
-        Column(modifier = Modifier.weight(1fr)) {
+        Column(modifier = Modifier.weight(1f)) {
             Text(text = app.name, fontSize = 16.sp, fontWeight = FontWeight.Bold)
             Text(text = app.category, fontSize = 14.sp, color = Color.Gray)
         }
